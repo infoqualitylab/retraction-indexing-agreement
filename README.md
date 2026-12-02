@@ -41,7 +41,8 @@ Follow these steps to set up the code:
 5. Copy the contents of `retraction-indexing-agreement/core/data/coverednotindexed` to `retraction-indexing-agreement/drop_crossref/coverednotindexed_old`. Shown below.
 6. Copy the relevant files of the subfolders of `retraction-indexing-agreement/core/data/` to `retraction-indexing-agreement/drop_crossref/retractionyear_old`. Shown below.
 7. Copy `retraction-indexing-agreement/core/data/unionlist/unionlist_completed_2024-07-09.csv` to `retraction-indexing-agreement/drop_crossref/unionlist_completed_old_2024-07-09.csv`. Shown below.
-8. Run the `Drop_Crossref.ipynb` notebook to filter out Crossref data.
+8. Copy `retraction-indexing-agreement/core/data/unionlist/unionlist_2024-07-09.csv` to `retraction-indexing-agreement/drop_crossref/unionlist_old_2024-07-09.csv`. Shown below.
+9. Run the `Drop_Crossref.ipynb` notebook to filter out Crossref data.
 10. Run the Step6 and Step7 notebooks to generate figures and results.
 
 Final repository structure. Items surrounded by "<>" are created by running the `core` part of the project and copying data over to `drop_crossref`.
