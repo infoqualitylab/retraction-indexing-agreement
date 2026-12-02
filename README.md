@@ -69,6 +69,7 @@ retraction-indexing-agreement/
 ├── drop_crossref/
 │   ├── coverednotindexed_old/
 │   │   ├── <contents of retraction-indexing-agreement/core/data/coverednotindexed>
+│   ├── data/
 │   ├── result/
 │   ├── retractionyear_old/
 │   │   ├── <bci_retractionyear_2024-07-03.csv>
