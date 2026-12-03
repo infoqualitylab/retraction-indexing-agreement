@@ -10,7 +10,7 @@ This is a longitudinal project that assesses the retraction indexing of publicat
 - Salami, M. O., McCumber, C., Schneider, J., & Williams, D. (2026). Analyzing the consistency of retraction indexing. MetaArXiv. TODO:DOI
 
 **Cite data as:**
-- Salami, M. O. & McCumber, C. (2026). Redacted dataset for Analyzing the Consistency of Retraction Indexing (Version 3) [Dataset]. University of Illinois Urbana-Champaign Databank. TODO:DOI
+- Salami, M. O. & McCumber, C. (2026). Redacted dataset for Analyzing the Consistency of Retraction Indexing (Version 3) [Dataset]. University of Illinois Urbana-Champaign Databank. https://doi.org/10.13012/B2IDB-8114408_V3
 
  **Code contributors:**
  - Jou Lee (ORCID: 0000-0001-8927-0370) prototyped an earlier version [v1.1.0](https://github.com/infoqualitylab/retraction-indexing-agreement/tree/v1.1.0) pipeline for the [STI2023 Paper](https://doi.org/10.55835/6441e5cae04dbe5586d06a5f).
