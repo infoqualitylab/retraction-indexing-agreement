@@ -7,7 +7,7 @@ This is a longitudinal project that assesses the retraction indexing of publicat
 - Salami, M. O., McCumber, C., & Williams, D. (2026). Retraction indexing agreement: Fall 2026 Preprint Final Code (2.1.3) [Python]. Zenodo. https://doi.org/10.5281/zenodo.24382523
 
 **Cite preprint as:**
-- Salami, M. O., McCumber, C., Schneider, J., & Williams, D. (2026). Analyzing the consistency of retraction indexing. MetaArXiv. TODO:DOI
+- Salami, M. O., McCumber, C., Williams, D., & Schneider, J. (2026). Analyzing the consistency of retraction indexing. MetaArXiv. TODO:DOI
 
 **Cite data as:**
 - Salami, M. O. & McCumber, C. (2026). Redacted dataset for Analyzing the Consistency of Retraction Indexing (Version 3) [Dataset]. University of Illinois Urbana-Champaign Databank. https://doi.org/10.13012/B2IDB-8114408_V3
