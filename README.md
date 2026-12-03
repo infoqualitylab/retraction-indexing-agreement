@@ -37,7 +37,7 @@ Follow these steps to set up the code:
 1. Download the "retraction-indexing-agreement" folder or clone the web URL: https://github.com/infoqualitylab/retraction-indexing-agreement.git
 2. Set your working directory to  `retraction-indexing-agreement/core` and create data and result subfolders. Create subfolders for data as shown below.
 3. Run the code in the `retraction-indexing-agreement/core/src` subfolder, starting with Step1 and continuing through Step5.
-4. Set your working directory to  `retraction-indexing-agreement/drop_crossref/` and create result, coverednotindexed_old, and retractionyear_old subfolders.
+4. Set your working directory to  `retraction-indexing-agreement/drop_crossref/` and create data, result, coverednotindexed_old, and retractionyear_old subfolders.
 5. Copy the contents of `retraction-indexing-agreement/core/data/coverednotindexed` to `retraction-indexing-agreement/drop_crossref/coverednotindexed_old`. Shown below.
 6. Copy the relevant files of the subfolders of `retraction-indexing-agreement/core/data/` to `retraction-indexing-agreement/drop_crossref/retractionyear_old`. Shown below.
 7. Copy `retraction-indexing-agreement/core/data/unionlist/unionlist_completed_2024-07-09.csv` to `retraction-indexing-agreement/drop_crossref/unionlist_completed_old_2024-07-09.csv`. Shown below.
