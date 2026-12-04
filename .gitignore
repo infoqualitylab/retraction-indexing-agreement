@@ -3,6 +3,7 @@ data/
 result/
 coverednotindexed_old/
 retractionyear_old/
+STI2023/
 
 # Non-versioned files
 crossref_provided_data_2024_07.csv
