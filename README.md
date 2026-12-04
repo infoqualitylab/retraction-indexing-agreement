@@ -2,6 +2,8 @@
 
 This is a longitudinal project that assesses the retraction indexing of publications across bibliographic databases.
 
+TODO latest release
+
 ## [Tag v2.1.3](2.1.3) [Latest Release] 
 **Cite code v2.1.3 as:**
 - Salami, M. O., McCumber, C., & Williams, D. (2026). Retraction indexing agreement: Fall 2026 Preprint Final Code (2.1.3) [Python]. Zenodo. https://doi.org/10.5281/zenodo.24382523
@@ -67,9 +69,10 @@ retraction-indexing-agreement/
 │   │   ├── Step3_DataCollection_of_Indexedasretracted_and_Coveredin.ipynb
 │   │   ├── Step4_DataCollection_of_RetractionYear.ipynb
 │   │   ├── Step5_JournalFieldClassification.ipynb
-├── drop_crossref/
+├── integrate_crossref/
 │   ├── coverednotindexed_old/
 │   │   ├── <contents of retraction-indexing-agreement/core/data/coverednotindexed>
+│   ├── <crossref_provided_data_2024_07.csv>
 │   ├── data/
 │   ├── result/
 │   ├── retractionyear_old/
@@ -80,7 +83,7 @@ retraction-indexing-agreement/
 │   │   ├── <pubmed_retractionyear_2024-07-03.csv>
 │   │   ├── <retractionwatch_2024-07-03.csv>
 │   │   ├── <webofsciencecore_retractionyear_2024-07-03.csv>
-│   ├── Drop_Crossref.ipynb
+│   ├── Integrate_Crossref.ipynb
 │   ├── Step6_ DataAnalysis.ipynb
 │   ├── Step7_ OtherInPaperAnalysis.ipynb
 │   ├── <unionlist_old_2024-07-09.csv>
